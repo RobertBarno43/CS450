@@ -1,13 +1,16 @@
 {
   "files": {
-    "main.css": "/CS450/static/css/main.88e29bea.css",
-    "main.js": "/CS450/static/js/main.3268d3fc.js",
+    "main.css": "/CS450/static/css/main.fde9da11.css",
+    "main.js": "/CS450/static/js/main.6a16850c.js",
+    "static/media/Borzoi_placeholder.jpg": "/CS450/static/media/Borzoi_placeholder.10d45eff42a44f90568f.jpg",
+    "static/media/dachshund_placeholder.jpg": "/CS450/static/media/dachshund_placeholder.6eb89faf08c4af2c4aa7.jpg",
+    "static/media/Italian-Greyhound_placeholder.jpg": "/CS450/static/media/Italian-Greyhound_placeholder.11ef27152e333badf054.jpg",
     "index.html": "/CS450/index.html",
-    "main.88e29bea.css.map": "/CS450/static/css/main.88e29bea.css.map",
-    "main.3268d3fc.js.map": "/CS450/static/js/main.3268d3fc.js.map"
+    "main.fde9da11.css.map": "/CS450/static/css/main.fde9da11.css.map",
+    "main.6a16850c.js.map": "/CS450/static/js/main.6a16850c.js.map"
   },
   "entrypoints": [
-    "static/css/main.88e29bea.css",
-    "static/js/main.3268d3fc.js"
+    "static/css/main.fde9da11.css",
+    "static/js/main.6a16850c.js"
   ]
 }
