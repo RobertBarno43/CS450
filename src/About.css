@@ -1,0 +1,75 @@
+.about-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 350px;
+  padding: 40px 0;
+}
+
+
+.about-title {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+.about-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center; /* vertically center image and text */
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+.info-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+
+.about-photo {
+  margin-right: 32px;
+}
+
+
+.profile-image {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 4px solid #7851a9;
+  object-fit: cover;
+  background: #eee;
+}
+
+
+.about-info h2 {
+  margin: 0 0 8px 0;
+  color: #333;
+  font-size: 2rem;
+}
+
+
+
+
+.about-info p {
+  margin: 0;
+  color: #333;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+
+.about-info {
+
+
+  max-width: 1500px;
+  min-width: 240px;
+}
+

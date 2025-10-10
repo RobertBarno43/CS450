@@ -1,0 +1,142 @@
+.portfolio-section {
+  padding: 40px 0;
+  background: white;
+}
+
+
+.portfolio-title {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  position: relative;
+}
+.portfolio-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background-color: #464646;
+}
+
+
+.portfolio-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: center;
+}
+
+
+.project-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(40, 60, 100, 0.13);
+  width: 330px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 28px 22px;
+  transition: box-shadow 0.2s;
+}
+
+
+.project-card:hover {
+  box-shadow: 0 6px 28px rgba(40, 60, 100, 0.20);
+}
+
+
+.project-image-wrap {
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  background: #eef0fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.project-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.project-title {
+  color: #333;
+  font-size: 1.2rem;
+  margin: 8px 0 4px 0;
+  font-weight: 700;
+  text-align: center;
+}
+
+
+.project-description {
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+
+.project-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+
+.project-tech {
+  background: #eef4fd;
+  color: #333;
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 0.92rem;
+}
+
+
+.project-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+
+.project-btn {
+  background: #4f8cff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+
+.project-btn:hover,
+.project-btn:focus {
+  background: #325bca;
+}
+
+
+.project-btn-live {
+  background: #666;
+}
+
+
+.project-btn-live:hover,
+.project-btn-live:focus {
+  background: #333;
+}
+
+
