@@ -24,7 +24,7 @@ function About() {
       <div className="about-container">
         <div className="about-photo">
           <img
-            src="/Borzoi_placeholder.jpg"
+            src="https://ui-avatars.com/api/?name=Profile&background=7851a9&color=fff&rounded=true"
             alt="Profile"
             className="profile-image"
           />
