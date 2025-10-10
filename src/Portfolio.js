@@ -1,5 +1,8 @@
 import { Component } from 'react';
 import './Portfolio.css';
+import pic2 from "./Images/dachshund_placeholder.jpg";
+import pic3 from "./Images/Italian-Greyhound_placeholder.jpg";
+
 
 
 class Portfolio extends Component {
@@ -8,13 +11,13 @@ class Portfolio extends Component {
     this.state = {
       projects: [
         {
-          project_image: "/dachshund_placeholder.jpg",
+          project_image: pic2,
           title: "E-commerce Website",
           description: "A full-stack e-commerce platform built with React and Node.js",
           technologies: ["React", "Node.js", "MongoDB", "CSS3"],
         },
         {
-          project_image: "/Italian-Greyhound_placeholder.jpg",
+          project_image: pic3,
           title: "Task Management App",
           description: "A collaborative task management application with real-time updates",
           technologies: ["React", "Socket.io", "Express", "PostgreSQL"],

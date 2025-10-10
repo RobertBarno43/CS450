@@ -1,5 +1,6 @@
 import React from 'react';
 import './About.css';
+import pic1 from "./Images/Borzoi_placeholder.jpg";
 
 
 function About() {
@@ -24,7 +25,7 @@ function About() {
       <div className="about-container">
         <div className="about-photo">
           <img
-            src="https://ui-avatars.com/api/?name=Profile&background=7851a9&color=fff&rounded=true"
+            src={pic1}
             alt="Profile"
             className="profile-image"
           />
